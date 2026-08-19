@@ -1,0 +1,25 @@
+header{
+    background:blueviolet ;
+    padding: 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 3rem;
+}
+button{
+    padding: 10px;
+    margin: 5px;
+}
+body{
+    background: blueviolet;
+    height: 100vh;
+
+}
+
+.s1{
+    background: blueviolet;
+    display: flex;
+    justify-content:space-evenly;
+    align-items:center;
+    color: white;
+}
